@@ -1,0 +1,2 @@
+Welcome to the parkfriends wiki!
+jhdbhujashknbxzkjzljawek4rh5bnyhmkfblv;xczladsweqkj34hne5bmjn nyghmdfclxc/;zaoqwKHJSEB4DNR5 MNVB,C .KClaSQWjke234
